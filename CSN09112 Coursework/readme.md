@@ -10,6 +10,7 @@ this is the reference image i used for this setup
 i have then installed snort on both the windows 7 and ubuntu machines with the images of the downloads showen below 
 
 windows 7
+
 <img width="714" height="444" alt="Screenshot 2026-12-14 192332" src="https://github.com/user-attachments/assets/5c2ea5c8-b40d-4e6e-9db3-631d17e3e9fc" />
 
 ubuntu 
@@ -28,11 +29,31 @@ i will be using both bot and controller on the ubuntu machine as i haven't been 
 using Wireshark while the bot and controller where connected i found these when following the TCP stream of the packets
 
 <img width="689" height="216" alt="image" src="https://github.com/user-attachments/assets/310c4d7f-cebf-49da-90e3-211a5f7f94c7" />
+
 <img width="683" height="197" alt="image" src="https://github.com/user-attachments/assets/a1f99788-8e6a-4198-b116-3e229cde9715" />
 
 i got this from bills sample file in the course work github section
 
 <img width="638" height="215" alt="image" src="https://github.com/user-attachments/assets/f6a7eac9-b743-40ab-bb05-ec649351aa65" />
+i got this morse code alphabet from google to translate this morse code from the findings into readable text
+<img width="442" height="415" alt="image" src="https://github.com/user-attachments/assets/713e6de4-483b-4166-9071-356c227f236c" />
+
+the encryption from my conversion comes out as hello Dave 
+
 
 # snort
 
+## I have added 3 rules 
+
+the  1st checks the port and detects the usage of port 5000 to 5010
+
+the 2nd rule checks for specific plaintext found by the wire shark scan the scan checks for the phrase "the citys of france"
+
+the 3rd rule checks for the phrase "bye"and aleart i the phrase is detected 
+
+i have set these rules to be in only ports 5000 to 5010 to keep reduce the chances of false positives 
+
+<img width="1401" height="580" alt="image" src="https://github.com/user-attachments/assets/d90ba846-3d67-444e-91bc-157c1db50ef4" />
+i configured the rules and have tested to verify that they configure successfuly as showen in the screanshot below
+
+<img width="467" height="98" alt="image" src="https://github.com/user-attachments/assets/78b37f76-4c4f-4cc9-b4c7-a7e845d152f7" />
