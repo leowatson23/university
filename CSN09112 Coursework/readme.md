@@ -24,9 +24,15 @@ now i will be installing the bot and controller but while i have been trying ins
 
 # running the bot and controller on the ubuntu machine
 i will be using both bot and controller on the ubuntu machine as i haven't been able to get it working on the windows 7 machine 
-
-using Wireshark while the bod and controller where connected 
+# wireshark
+using Wireshark while the bot and controller where connected i found these when following the TCP stream of the packets
 
 <img width="689" height="216" alt="image" src="https://github.com/user-attachments/assets/310c4d7f-cebf-49da-90e3-211a5f7f94c7" />
 <img width="683" height="197" alt="image" src="https://github.com/user-attachments/assets/a1f99788-8e6a-4198-b116-3e229cde9715" />
+
+i got this from bills sample file in the course work github section
+
+<img width="638" height="215" alt="image" src="https://github.com/user-attachments/assets/f6a7eac9-b743-40ab-bb05-ec649351aa65" />
+
+# snort
 
