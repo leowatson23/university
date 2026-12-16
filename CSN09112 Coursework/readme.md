@@ -21,3 +21,12 @@ ubuntu
 now i will be installing the bot and controller but while i have been trying install the bot and controller i ran into some problems with the windows 7 machine and it wouldnt let me run the bot on that device but i can run both on ubuntu as shown below
 
 <img width="591" height="760" alt="image" src="https://github.com/user-attachments/assets/54fe70fe-64ea-457f-83a0-8ac0682cb12b" />
+
+# running the bot and controller on the ubuntu machine
+i will be using both bot and controller on the ubuntu machine as i haven't been able to get it working on the windows 7 machine 
+
+using Wireshark while the bod and controller where connected 
+
+<img width="689" height="216" alt="image" src="https://github.com/user-attachments/assets/310c4d7f-cebf-49da-90e3-211a5f7f94c7" />
+<img width="683" height="197" alt="image" src="https://github.com/user-attachments/assets/a1f99788-8e6a-4198-b116-3e229cde9715" />
+
