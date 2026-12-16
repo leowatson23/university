@@ -15,3 +15,9 @@ windows 7
 ubuntu 
 
 <img width="861" height="492" alt="Screenshot 2026-12-14 203428" src="https://github.com/user-attachments/assets/80cf4022-70bd-42bf-8247-ea6aeda9727c" />
+
+# bot and controler install 
+
+now i will be installing the bot and controller but while i have been trying install the bot and controller i ran into some problems with the windows 7 machine and it wouldnt let me run the bot on that device but i can run both on ubuntu as shown below
+
+<img width="591" height="760" alt="image" src="https://github.com/user-attachments/assets/54fe70fe-64ea-457f-83a0-8ac0682cb12b" />
