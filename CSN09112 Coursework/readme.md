@@ -5,6 +5,8 @@ to start this i have used the labs we had in the course to set up the base netwo
 this is the reference image i used for this setup 
 <img width="1810" height="981" alt="image" src="https://github.com/user-attachments/assets/d675ca43-097f-47fd-b53c-a990b2203990" />
 
+#snort
+
 i have then installed snort on both the windows 7 and ubuntu machines with the images of the downloads showen below 
 
 windows 7
