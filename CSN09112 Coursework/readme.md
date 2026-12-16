@@ -1,3 +1,12 @@
 # CSN09112 Coursework
 to start this i have used the labs we had in the course to set up the base network with some adjustments to match the network specifications for the course work as shown below  
 <img width="1629" height="544" alt="Screenshot 2026-12-14 192424" src="https://github.com/user-attachments/assets/3d6072de-7d70-4327-9e1e-7f5ea7607a93" />
+
+this is the reference image i used for this setup 
+<img width="1810" height="981" alt="image" src="https://github.com/user-attachments/assets/d675ca43-097f-47fd-b53c-a990b2203990" />
+
+i have then installed snort on both the windows 7 and ubuntu machines with the images of the downloads showen below 
+windows 7
+<img width="714" height="444" alt="Screenshot 2026-12-14 192332" src="https://github.com/user-attachments/assets/5c2ea5c8-b40d-4e6e-9db3-631d17e3e9fc" />
+ubuntu 
+<img width="861" height="492" alt="Screenshot 2026-12-14 203428" src="https://github.com/user-attachments/assets/80cf4022-70bd-42bf-8247-ea6aeda9727c" />
