@@ -24,8 +24,11 @@ now i will be installing the bot and controller but while i have been trying ins
 <img width="591" height="760" alt="image" src="https://github.com/user-attachments/assets/54fe70fe-64ea-457f-83a0-8ac0682cb12b" />
 
 # running the bot and controller on the ubuntu machine
+
 i will be using both bot and controller on the ubuntu machine as i haven't been able to get it working on the windows 7 machine 
+
 # wireshark
+
 using Wireshark while the bot and controller where connected i found these when following the TCP stream of the packets
 
 <img width="689" height="216" alt="image" src="https://github.com/user-attachments/assets/310c4d7f-cebf-49da-90e3-211a5f7f94c7" />
@@ -33,7 +36,7 @@ using Wireshark while the bot and controller where connected i found these when 
 <img width="683" height="197" alt="image" src="https://github.com/user-attachments/assets/a1f99788-8e6a-4198-b116-3e229cde9715" />
 
 i got this from bills sample file in the course work github section
-<img width="442" height="415" alt="image" src="https://github.com/user-attachments/assets/713e6de4-483b-4166-9071-356c227f236c" />
+
 <img width="638" height="215" alt="image" src="https://github.com/user-attachments/assets/f6a7eac9-b743-40ab-bb05-ec649351aa65" />
 
 i got this morse code alphabet from google to translate these morse code ciphers from the findings into readable text
@@ -88,6 +91,21 @@ and the possible botnet is any packets suing 5000 to 5010
 
 i also have the alert file in the log showing all alerts
 
+i have a similar screenshot that matches what was given 
+this shows the payload alert
+<img width="511" height="92" alt="image" src="https://github.com/user-attachments/assets/98acb8f2-9508-4a6a-925d-fff5581359ca" />
+
+
 <img width="704" height="580" alt="image" src="https://github.com/user-attachments/assets/44805a18-8fec-4179-9662-a665ab7065a1" />
 
+~bot on windows 7 and the controller on ubuntu 
+
+i have got the bot set up on ubuntu now and i will be runing the same tests as i did when i was on the ubuntu server 
+
+the bot now runs on the windows 7 server
+
+<img width="704" height="360" alt="image" src="https://github.com/user-attachments/assets/ede718ff-e939-49bb-866c-d79359611865" />
+i used the wire hark on the windows device while the bot was active and this is the results 
+
+<img width="532" height="410" alt="image" src="https://github.com/user-attachments/assets/8e7c41fb-a27f-4935-b4b7-0225d0e101d9" />
 
