@@ -33,12 +33,23 @@ using Wireshark while the bot and controller where connected i found these when 
 <img width="683" height="197" alt="image" src="https://github.com/user-attachments/assets/a1f99788-8e6a-4198-b116-3e229cde9715" />
 
 i got this from bills sample file in the course work github section
-
-<img width="638" height="215" alt="image" src="https://github.com/user-attachments/assets/f6a7eac9-b743-40ab-bb05-ec649351aa65" />
-i got this morse code alphabet from google to translate this morse code from the findings into readable text
 <img width="442" height="415" alt="image" src="https://github.com/user-attachments/assets/713e6de4-483b-4166-9071-356c227f236c" />
+<img width="638" height="215" alt="image" src="https://github.com/user-attachments/assets/f6a7eac9-b743-40ab-bb05-ec649351aa65" />
 
-the encryption from my conversion comes out as hello Dave 
+i got this morse code alphabet from google to translate these morse code ciphers from the findings into readable text
+
+<img width="442" height="415" alt="image" src="https://github.com/user-attachments/assets/d65d8266-9420-4d70-a9fa-538ffe5f64fe" />
+
+<img width="638" height="215" alt="Screenshot 2026-12-16 194037" src="https://github.com/user-attachments/assets/09c18870-1b54-47a8-80fa-d7161e4fdf13" />
+
+
+the encryption from this morse code comes out as hello Dave
+
+<img width="723" height="421" alt="image" src="https://github.com/user-attachments/assets/e08a84c5-0b4e-4374-b3e2-f59efd595d67" />
+
+the encryption from here comes out as an apple a day keeps the doctor away
+ 
+
 
 
 # snort
@@ -51,9 +62,32 @@ the 2nd rule checks for specific plaintext found by the wire shark scan the scan
 
 the 3rd rule checks for the phrase "bye"and aleart i the phrase is detected 
 
-i have set these rules to be in only ports 5000 to 5010 to keep reduce the chances of false positives 
+i have set these rules to be in only ports 5000 to 5010 to reduce the chances of false positives 
 
 <img width="1401" height="580" alt="image" src="https://github.com/user-attachments/assets/d90ba846-3d67-444e-91bc-157c1db50ef4" />
+
 i configured the rules and have tested to verify that they configure successfuly as showen in the screanshot below
 
 <img width="467" height="98" alt="image" src="https://github.com/user-attachments/assets/78b37f76-4c4f-4cc9-b4c7-a7e845d152f7" />
+
+i have added the ports to the config file
+
+<img width="505" height="89" alt="image" src="https://github.com/user-attachments/assets/c6555fcb-8de4-4ff6-8ca8-cead412b9abc" />
+
+i have created a log file and exported a snort log into it and after viewing a the log i can see that my filters are there
+the botnet payload contains the phrase the cities of france 
+
+<img width="420" height="715" alt="image" src="https://github.com/user-attachments/assets/4dc8ab7e-2f67-438f-a965-5c98f667e1e1" />
+the botnet bye content contains the word bye in it 
+
+<img width="496" height="395" alt="image" src="https://github.com/user-attachments/assets/74a3bfaa-c3be-47ed-a6fe-2cb6a7a7a843" />
+
+and the possible botnet is any packets suing 5000 to 5010
+
+<img width="247" height="71" alt="image" src="https://github.com/user-attachments/assets/83a397fb-dd0e-435f-9f9d-8786fe7e79b7" />
+
+i also have the alert file in the log showing all alerts
+
+<img width="704" height="580" alt="image" src="https://github.com/user-attachments/assets/44805a18-8fec-4179-9662-a665ab7065a1" />
+
+
