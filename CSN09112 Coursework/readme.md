@@ -113,3 +113,6 @@ i used the wire hark on the windows device while the bot was active and this is 
 
 this is the code from the bot and controller from the Ubuntu side
 
+i have taken the large output and used cyber chef to sho me that it is a gif file 
+
+<img width="981" height="700" alt="image" src="https://github.com/user-attachments/assets/85b8f698-e822-4fd5-ac8e-e563c8836d87" />
