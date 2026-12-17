@@ -93,6 +93,7 @@ i also have the alert file in the log showing all alerts
 
 i have a similar screenshot that matches what was given 
 this shows the payload alert
+
 <img width="511" height="92" alt="image" src="https://github.com/user-attachments/assets/98acb8f2-9508-4a6a-925d-fff5581359ca" />
 
 
@@ -105,7 +106,10 @@ i have got the bot set up on ubuntu now and i will be runing the same tests as i
 the bot now runs on the windows 7 server
 
 <img width="704" height="360" alt="image" src="https://github.com/user-attachments/assets/ede718ff-e939-49bb-866c-d79359611865" />
+
 i used the wire hark on the windows device while the bot was active and this is the results 
 
 <img width="532" height="410" alt="image" src="https://github.com/user-attachments/assets/8e7c41fb-a27f-4935-b4b7-0225d0e101d9" />
+
+this is the code from the bot and controller from the Ubuntu side
 
