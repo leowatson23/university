@@ -164,6 +164,13 @@ and the conformation of the GIF file in the ubuntu machine
 
 <img width="555" height="85" alt="Screenshot 2026-12-17 162607" src="https://github.com/user-attachments/assets/fb1c3cf0-54f4-40d7-95fb-7c92ca37a42a" />
 
+the morse code i discovered spells out 
+
+an apple a day keeps the doctor away 
+
+and the other one spells out 
+
+hello dave
 
 ## Verification of findings
 with the rules implemented i got alerts from snort that showed bot activity 
@@ -171,6 +178,14 @@ with the rules implemented i got alerts from snort that showed bot activity
 <img width="943" height="260" alt="03-Alert-output" src="https://github.com/user-attachments/assets/a898cb42-439c-4031-90eb-d00cd31de890" />
 
 <img width="1004" height="180" alt="04-Alert-output" src="https://github.com/user-attachments/assets/6c7171ed-5f27-44dc-bd8c-463945a07b7f" />
+
+the morse code i discovered spells out 
+
+an apple a day keeps the doctor away 
+
+and the other one spells out 
+
+hello dave
 
 
 ## Potential of compromise 
