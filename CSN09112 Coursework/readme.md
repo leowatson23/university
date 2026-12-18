@@ -10,17 +10,47 @@ to start this i have used the labs we had in the course to set up the base netwo
 this is the reference image i used for this setup 
 <img width="1810" height="981" alt="image" src="https://github.com/user-attachments/assets/d675ca43-097f-47fd-b53c-a990b2203990" />
 
+
+
+## System configuration
+
 these are the setup for my pfsense firewall
 
 <img width="811" height="445" alt="04-pfSense-LAN-rules" src="https://github.com/user-attachments/assets/43dc052e-9e5b-4e58-9e1e-92960cf24ca0" />
 
 <img width="780" height="371" alt="05-pfSense-OPT1-rules" src="https://github.com/user-attachments/assets/f8ece9c7-22b5-4da5-b6b6-50b67f10224c" />
 
+the config of the ubuntu device
 
+<img width="617" height="401" alt="image" src="https://github.com/user-attachments/assets/3c0b5081-7a3a-4063-8493-c3701895c579" />
 
-## System configuration
+the config of the windows 7
+<img width="795" height="407" alt="02-Windows-DMZ-ipconfig" src="https://github.com/user-attachments/assets/dfd88688-e0f8-411c-86f2-039270735b94" />
+
+the kali public config
+
+<img width="735" height="461" alt="image" src="https://github.com/user-attachments/assets/6b1f5268-5c84-46d2-b7c2-c140d9584498" />
+
 
 ## Tools and software
+
+i installed snort on the windows 7 device
+<img width="725" height="360" alt="06-Windows-interfaces" src="https://github.com/user-attachments/assets/6bfb771f-9243-44c2-830c-e046168f2ff7" />
+
+i installed snort on the ubuntu device
+
+<img width="1544" height="679" alt="Screenshot 2026-12-14 201504" src="https://github.com/user-attachments/assets/7a3688c6-b651-467a-ad3d-0ad2c853771b" />
+
+i used wireshark on the ubuntu device 
+
+<img width="1090" height="624" alt="image" src="https://github.com/user-attachments/assets/1d7f1b1c-7c1d-4111-a6b8-f38a4c3e1f45" />
+
+
+i used wireshark on the windows 7 device
+
+<img width="834" height="593" alt="image" src="https://github.com/user-attachments/assets/d69d9753-40c5-4626-a74d-30e2f4fb6e6a" />
+
+
 
 ## Investigation methods
 
