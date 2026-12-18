@@ -54,6 +54,23 @@ i used wireshark on the windows 7 device
 
 ## Investigation methods
 
+i captured packets sent between the controler and the bot
+
+<img width="1154" height="572" alt="Screenshot 2026-12-16 173929" src="https://github.com/user-attachments/assets/e609118e-9e85-4f71-96c2-5f0fe764a9ee" />
+
+and i used snort to detect the packets from the hosts
+
+<img width="861" height="492" alt="Screenshot 2026-12-14 203428" src="https://github.com/user-attachments/assets/9d132837-35bf-43ac-8efb-ff1c6bb4c11c" />
+
+<img width="751" height="504" alt="Screenshot 2026-12-14 221348" src="https://github.com/user-attachments/assets/2f8244cd-0785-4dc5-a1c1-2b7c3725d47d" />
+
+
+
+
+
+
+
+
 # Botnet analysis 
 
 ## Botnet components review 
