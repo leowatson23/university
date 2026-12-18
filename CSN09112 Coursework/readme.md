@@ -66,18 +66,60 @@ and i used snort to detect the packets from the hosts
 
 
 
-
-
-
-
-
 # Botnet analysis 
 
-## Botnet components review 
+## Botnet components review
+
+this is the file of the botnet and controller suplied as the corsework 
+
+<img width="734" height="431" alt="image" src="https://github.com/user-attachments/assets/ca968a6c-440d-4d05-9b71-151897837037" />
+
+the bot running on windows 7
+
+<img width="642" height="146" alt="image" src="https://github.com/user-attachments/assets/08256669-4655-45a9-8f7e-1a7a701cd03f" />
+
+the controller running on ubuntu 
+
+<img width="498" height="183" alt="image" src="https://github.com/user-attachments/assets/160c53dc-10cd-4501-8643-e3cabc82931c" />
+
+
+the bot and controller both running on ubuntu 
+
+<img width="591" height="760" alt="Screenshot 2026-12-16 153309" src="https://github.com/user-attachments/assets/312ef0cd-b7af-4923-9658-7b4f1595164d" />
+
 
 ## Dynamic analysis
 
+task manger on widows 
+
+<img width="388" height="372" alt="image" src="https://github.com/user-attachments/assets/28970c0e-e2de-4533-8043-3557c8388383" />
+
+after the bot
+
+<img width="382" height="378" alt="image" src="https://github.com/user-attachments/assets/10bc9430-7185-44db-85bd-1e53eb7c3d3e" />
+
+
+prosses monitor on ubuntu 
+
+
+this is before the controller is active 
+
+<img width="573" height="369" alt="image" src="https://github.com/user-attachments/assets/9196faba-97f2-473e-af82-09500056ef03" />
+
+this is after the controller is active 
+
+<img width="564" height="323" alt="image" src="https://github.com/user-attachments/assets/8b326c70-fde4-4c5e-a4c0-57b39492a3b7" />
+
+this shows the wireshark softwere capturing packets 
+
+<img width="1154" height="572" alt="01-Wireshark-Ubuntu-loopback" src="https://github.com/user-attachments/assets/69975b9d-df10-4e53-bda3-34941d5df524" />
+
+
 ## Network connection analysis
+
+this shows the wireshark softwere capturing packets 
+
+<img width="1154" height="572" alt="01-Wireshark-Ubuntu-loopback" src="https://github.com/user-attachments/assets/69975b9d-df10-4e53-bda3-34941d5df524" />
 
 ## Traffic analysis 
 
