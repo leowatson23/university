@@ -195,6 +195,17 @@ ash showmen in all the above sections the evidence of compromise is showen in th
 
 ## IDS deployment 
 
+snort instalation and configuration for ubuntu and windows 7 
+
+<img width="467" height="98" alt="01-Snort-config-validation" src="https://github.com/user-attachments/assets/5021f93c-bf52-45ef-abd9-351ba6a8af99" />
+
+<img width="751" height="504" alt="Screenshot 2026-12-14 221348" src="https://github.com/user-attachments/assets/399a028e-ec8b-4fa5-881d-3ac0a93fa603" />
+
+
+
+
+
+
 ## Detection rules development
 
 ## Individual snort rules 
