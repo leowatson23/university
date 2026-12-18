@@ -117,19 +117,64 @@ this shows the wireshark softwere capturing packets
 
 ## Network connection analysis
 
-this shows the wireshark softwere capturing packets 
+this shows the wireshark softwere capturing packets and examening tcp conections based on ports
 
 <img width="1154" height="572" alt="01-Wireshark-Ubuntu-loopback" src="https://github.com/user-attachments/assets/69975b9d-df10-4e53-bda3-34941d5df524" />
 
 ## Traffic analysis 
 
-## Response analysis 
+i received these packets as showen in the previous sections and used them to assess the information they have 
 
-## Encoded and encrypted traffic 
+<img width="1154" height="572" alt="01-Wireshark-Ubuntu-loopback" src="https://github.com/user-attachments/assets/69975b9d-df10-4e53-bda3-34941d5df524" />
+
+## Response analysis 
+i found these files in the TCP stream when analyising them
+<img width="689" height="216" alt="02-TCP-stream" src="https://github.com/user-attachments/assets/e7d75cb2-a97a-42fb-9f1f-fd0feaa47343" />
+
+<img width="689" height="216" alt="03-TCP-stream" src="https://github.com/user-attachments/assets/47943a1e-d688-42a2-bf35-593c2583126d" />
+
+<img width="683" height="197" alt="04-TCP-stream" src="https://github.com/user-attachments/assets/04298325-d664-48b4-82d3-8ed6f95c638f" />
+
+## Encoded and encrypted traffic
+
+i found some imbedded files and encrypted traffic when investigating the network
+
+Ubuntu 
+<img width="723" height="421" alt="06-Stream-detail" src="https://github.com/user-attachments/assets/5bba348c-9cd2-4df8-91fd-d76ab3c58613" />
+
+<img width="638" height="215" alt="07-Stream-detail" src="https://github.com/user-attachments/assets/ea3be051-9391-46cf-a853-44ef4d63a433" />
+
+<img width="683" height="197" alt="08-Stream-detail" src="https://github.com/user-attachments/assets/51ee59b7-e60a-42fd-bc63-4199cc8b58cc" />
+
+<img width="689" height="216" alt="09-Stream-detail" src="https://github.com/user-attachments/assets/344150a7-b1c3-407b-86ac-c9d63c95349b" />
+
+windows 7
+
+<img width="552" height="456" alt="Screenshot 2026-12-17 144251" src="https://github.com/user-attachments/assets/e4f94d5b-6017-43ab-a133-a225f43028d5" />
+
+i then decoded the base64 that showed a GIF file
+
+<img width="1001" height="657" alt="Screenshot 2026-12-17 160941" src="https://github.com/user-attachments/assets/fe8848ea-5949-4312-aa56-ee8a7439a57a" /> 
+
+then filtered it into a type of file to make it clearthat it was a GIF
+
+<img width="981" height="700" alt="Screenshot 2026-12-17 161125" src="https://github.com/user-attachments/assets/b86a68df-07e6-4725-9649-49796763ad8c" />
+
+and the conformation of the GIF file in the ubuntu machine 
+
+<img width="555" height="85" alt="Screenshot 2026-12-17 162607" src="https://github.com/user-attachments/assets/fb1c3cf0-54f4-40d7-95fb-7c92ca37a42a" />
+
 
 ## Verification of findings
+with the rules implemented i got alerts from snort that showed bot activity 
+
+<img width="943" height="260" alt="03-Alert-output" src="https://github.com/user-attachments/assets/a898cb42-439c-4031-90eb-d00cd31de890" />
+
+<img width="1004" height="180" alt="04-Alert-output" src="https://github.com/user-attachments/assets/6c7171ed-5f27-44dc-bd8c-463945a07b7f" />
+
 
 ## Potential of compromise 
+ash showmen in all the above sections the evidence of compromise is showen in the screanshots 
 
 # Intrusion detection system
 
