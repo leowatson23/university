@@ -2,6 +2,7 @@
 
 # Lab environment
 
+## Network topology 
 
 to start this i have used the labs we had in the course to set up the base network with some adjustments to match the network specifications for the course work as shown below  
 <img width="1629" height="544" alt="Screenshot 2026-12-14 192424" src="https://github.com/user-attachments/assets/3d6072de-7d70-4327-9e1e-7f5ea7607a93" />
@@ -16,7 +17,6 @@ these are the setup for my pfsense firewall
 <img width="780" height="371" alt="05-pfSense-OPT1-rules" src="https://github.com/user-attachments/assets/f8ece9c7-22b5-4da5-b6b6-50b67f10224c" />
 
 
-## Network topology 
 
 ## System configuration
 
