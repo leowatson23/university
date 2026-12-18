@@ -202,20 +202,27 @@ snort instalation and configuration for ubuntu and windows 7
 <img width="751" height="504" alt="Screenshot 2026-12-14 221348" src="https://github.com/user-attachments/assets/399a028e-ec8b-4fa5-881d-3ac0a93fa603" />
 
 
-
-
-
-
 ## Detection rules development
 
-## Individual snort rules 
+the 3 rules developed for the coursework 
+
+<img width="870" height="155" alt="02-Local-rules" src="https://github.com/user-attachments/assets/8357b111-dad1-4c49-968e-1da6083a62cc" />
 
 ## IDS testing 
 
+this is the testing of the rules and the evedence.
+<img width="965" height="108" alt="image" src="https://github.com/user-attachments/assets/72870d04-fe1a-4586-bfbb-693b02a281db" />
+
+<img width="987" height="54" alt="image" src="https://github.com/user-attachments/assets/9f620a75-ff61-4256-8899-b7bc984c271d" />
+
+
+
+
 ## False positives
+as showmen in the evidence the rules work but as i had to work around the sum check there are a lot of alerts 
 
 ## Evaluation of limitations 
-
+the evidence for this section is reflected by all evidence added to the previous sections of this GitHub 
 
 
 
