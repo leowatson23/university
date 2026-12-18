@@ -9,6 +9,13 @@ to start this i have used the labs we had in the course to set up the base netwo
 this is the reference image i used for this setup 
 <img width="1810" height="981" alt="image" src="https://github.com/user-attachments/assets/d675ca43-097f-47fd-b53c-a990b2203990" />
 
+these are the setup for my pfsense firewall
+
+<img width="811" height="445" alt="04-pfSense-LAN-rules" src="https://github.com/user-attachments/assets/43dc052e-9e5b-4e58-9e1e-92960cf24ca0" />
+
+<img width="780" height="371" alt="05-pfSense-OPT1-rules" src="https://github.com/user-attachments/assets/f8ece9c7-22b5-4da5-b6b6-50b67f10224c" />
+
+
 ## Network topology 
 
 ## System configuration
